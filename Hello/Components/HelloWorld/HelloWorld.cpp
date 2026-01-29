@@ -15,7 +15,6 @@ namespace Hello {
 HelloWorld ::HelloWorld(const char* const compName) : HelloWorldComponentBase(compName) {}
 
 HelloWorld ::~HelloWorld() {}
-
 // ----------------------------------------------------------------------
 // Handler implementations for commands
 // ----------------------------------------------------------------------
